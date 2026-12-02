@@ -700,13 +700,6 @@ function renderCatalog() {
                 : ""
             }
             <div class="card-media-overlay"></div>
-            <div class="card-badges-top">
-              <span class="badge-glass">
-                <span class="badge-accent-dot" aria-hidden="true"></span>
-                ${p.index} · ${p.gender}
-              </span>
-              <span class="badge-count">${p.gallery.length} Foto</span>
-            </div>
           </div>
 
           <div class="card-body">
