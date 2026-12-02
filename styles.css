@@ -20,8 +20,8 @@
   --wa-green-dark: #169c49;
   --danger: #f87171;
 
-  --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
-  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-serif: "Gotham", "Montserrat", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-sans: "Gotham", "Montserrat", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 
   --radius-sm: 10px;
   --radius-md: 18px;
@@ -291,14 +291,14 @@ a {
 }
 
 .hero-title {
-  margin: 0 0 38px;
-  max-width: 760px;
-  font-family: var(--font-serif);
-  font-size: clamp(2rem, 3.8vw, 3.15rem);
-  font-weight: 500;
-  line-height: 1.12;
-  letter-spacing: -0.01em;
-  color: var(--text-primary);
+  margin: 0 0 34px;
+  max-width: 640px;
+  font-family: var(--font-sans);
+  font-size: clamp(0.98rem, 1.45vw, 1.2rem);
+  font-weight: 400;
+  line-height: 1.35;
+  letter-spacing: 0.14em;
+  color: var(--text-secondary);
 }
 
 /* Quick Preview Strip */
@@ -343,10 +343,10 @@ a {
 
 .strip-name {
   display: block;
-  font-family: var(--font-serif);
-  font-size: 1rem;
+  font-family: var(--font-sans);
+  font-size: 0.86rem;
   font-weight: 600;
-  line-height: 1.15;
+  line-height: 1.25;
   color: var(--text-primary);
 }
 
@@ -390,10 +390,11 @@ a {
 
 .section-title {
   margin: 0;
-  font-family: var(--font-serif);
-  font-size: clamp(1.85rem, 3vw, 2.6rem);
-  font-weight: 500;
-  line-height: 1.1;
+  font-family: var(--font-sans);
+  font-size: clamp(1.5rem, 2.5vw, 2.1rem);
+  font-weight: 600;
+  line-height: 1.18;
+  letter-spacing: -0.01em;
   color: var(--text-primary);
 }
 
@@ -503,54 +504,8 @@ a {
 .card-media-overlay {
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, rgba(9, 9, 11, 0.32) 0%, transparent 34%, rgba(9, 9, 11, 0.72) 100%);
+  background: linear-gradient(180deg, transparent 58%, rgba(9, 9, 11, 0.55) 100%);
   pointer-events: none;
-}
-
-.card-badges-top {
-  position: absolute;
-  top: 14px;
-  left: 14px;
-  right: 14px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 8px;
-  pointer-events: none;
-}
-
-.badge-glass {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  padding: 5px 12px;
-  border-radius: var(--radius-pill);
-  background: rgba(9, 9, 11, 0.64);
-  backdrop-filter: blur(10px);
-  border: 1px solid rgba(255, 255, 255, 0.14);
-  font-size: 0.7rem;
-  font-weight: 600;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--text-primary);
-}
-
-.badge-accent-dot {
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-  background: var(--accent);
-  box-shadow: 0 0 10px var(--accent);
-}
-
-.badge-count {
-  padding: 5px 10px;
-  border-radius: var(--radius-pill);
-  background: rgba(9, 9, 11, 0.6);
-  backdrop-filter: blur(8px);
-  border: 1px solid rgba(255, 255, 255, 0.12);
-  font-size: 0.7rem;
-  color: var(--text-secondary);
 }
 
 .card-body {
@@ -579,10 +534,11 @@ a {
 
 .card-title {
   margin: 0;
-  font-family: var(--font-serif);
-  font-size: 1.85rem;
+  font-family: var(--font-sans);
+  font-size: 1.42rem;
   font-weight: 600;
-  line-height: 1.08;
+  line-height: 1.18;
+  letter-spacing: -0.01em;
   color: var(--text-primary);
 }
 
@@ -861,8 +817,8 @@ a {
 
 .table-product-name {
   display: block;
-  font-family: var(--font-serif);
-  font-size: 1.15rem;
+  font-family: var(--font-sans);
+  font-size: 0.96rem;
   font-weight: 600;
   color: var(--text-primary);
 }
@@ -1347,10 +1303,11 @@ a {
 
 .dialog-title {
   margin: 0 0 8px;
-  font-family: var(--font-serif);
-  font-size: clamp(2rem, 3vw, 2.6rem);
+  font-family: var(--font-sans);
+  font-size: clamp(1.55rem, 2.4vw, 2.05rem);
   font-weight: 600;
-  line-height: 1.05;
+  line-height: 1.14;
+  letter-spacing: -0.01em;
 }
 
 .dialog-meta-line {
@@ -1647,10 +1604,10 @@ a {
 
 .cart-title {
   margin: 0;
-  font-family: var(--font-serif);
-  font-size: 1.65rem;
+  font-family: var(--font-sans);
+  font-size: 1.35rem;
   font-weight: 600;
-  line-height: 1.1;
+  line-height: 1.18;
 }
 
 .cart-drawer-body {
